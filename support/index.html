@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Petal support</title>
+<meta name="claude:search" content="Support page for the Petal habit tracker app. It answers common questions about streaks, freezes, rest days, reminders, widgets, purchases and moving data, and gives the email address for help.">
+<meta name="description" content="Answers to common questions about Petal, and how to reach us.">
+<link rel="icon" href="../img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="../"><img src="../img/icon.png" alt="">Petal</a>
+  <a class="l" href="./" aria-current="page">Support</a>
+  <a class="l" href="../privacy-policy/">Privacy</a>
+</div></nav>
+
+<main class="band"><div class="wrap doc">
+  <h1>Support</h1>
+  <p class="lead" style="color:var(--ink2)">Answers to common questions. If yours isn’t here, write to us.</p>
+
+  <div class="contact">
+    <p style="margin:0 0 4px;color:var(--ink2)">Email</p>
+    <p class="mail" style="margin:0"><a href="mailto:contact@proteanstudios.com?subject=Petal%20support">contact@proteanstudios.com</a></p>
+    <p class="note" style="margin:8px 0 0">Please mention your iPhone model and iOS version. Petal's version is shown at the bottom of Settings.</p>
+  </div>
+
+  <h2>Questions</h2>
+  <div id="faq"></div>
+</div></main>
+
+<footer><div class="wrap">
+  <span class="sp">© 2026 Protean Studios Company Limited</span>
+  <a href="./">Support</a>
+  <a href="../privacy-policy/">Privacy Policy</a>
+  <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a>
+</div></footer>
+
+<script>
+{
+  const faq = [
+    ['How do I log a habit?', 'Tap its card on the Today screen. A tick habit is done in one tap, a count adds one each tap, and a timer starts or pauses. Touch and hold a card for more: undo, rest day, a note, edit or reorder.'],
+    ['How does the streak freeze work?', 'When freeze is on for a habit, the first missed day of each week is covered automatically, so your streak keeps going. It applies to day-based schedules, not to "times per week" or "times per month" habits.'],
+    ['What is a rest day?', 'A day off for one habit. It neither adds to the streak nor breaks it. Touch and hold the habit\'s card and choose Rest Day.'],
+    ['I forgot to log yesterday. Can I fix it?', 'Yes. Open the habit, tap the day in its calendar and set what happened. You can change any day from the day the habit was added up to today.'],
+    ['My reminders don\'t show up.', 'Check that notifications are allowed for Petal in the iPhone Settings app, under Notifications. A daily reminder is skipped on a day the habit is already done.'],
+    ['How do I add a widget?', 'Widgets come with Petal Lifetime. On the Home Screen, touch and hold an empty spot, tap Edit, then Add Widget, and pick Petal. For the Lock Screen, touch and hold the Lock Screen, tap Customize, choose Lock Screen and tap the widget area.'],
+    ['I bought Petal Lifetime but it shows as locked.', 'Open Settings in Petal and tap Restore Purchase, signed in with the same Apple Account you used to buy. The purchase also works on your other iPhones with that account.'],
+    ['How do I move my habits to a new iPhone?', 'Restoring your iPhone from a backup brings Petal\'s data with it. You can also use Settings > Export data on the old iPhone, then Import data on the new one.'],
+    ['How do I delete my data?', 'Delete the Petal app from your iPhone. Petal keeps no copy anywhere else.'],
+    ['Is there a subscription?', 'No. Petal is free for up to 3 habits. Petal Lifetime is a one-time purchase with no renewal.']
+  ];
+  const esc = s => s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  document.getElementById('faq').innerHTML = faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('');
+}
+</script>
+</body>
+</html>
