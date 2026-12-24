@@ -115,7 +115,7 @@
     ['bell', 'var(--butter)', 'Reminders on your schedule', 'Every day, chosen weekdays, a few times a week or month, or every few days. Night owls can start the new day as late as 5 AM.'],
     ['pen', 'var(--lav)', 'Notes for each day', 'Add a line about how it went. Notes collect on the habit\'s page.'],
     ['lock', 'var(--sky)', 'Private by design', 'No account, no server, no ads and no analytics. Your habits stay on your iPhone, and you can export them as a file.'],
-    ['globe', 'var(--peach-soft)', 'Made for everyone', 'Light and dark mode, large text, VoiceOver, and English or Vietnamese to match your iPhone.']
+    ['globe', 'var(--peach-soft)', 'Made for everyone', 'Light and dark mode, large text and VoiceOver. From version 1.1, ten languages, chosen to match your iPhone.']
   ];
   document.getElementById('feats').innerHTML = feats.map(([i, c, t, d]) =>
     `<div class="feat"><div class="dot" style="background:${c}"><svg viewBox="0 0 24 24" aria-hidden="true">${icons[i]}</svg></div><h3>${t}</h3><p>${d}</p></div>`).join('');
